@@ -1,0 +1,178 @@
+{
+  "description": "Approximate service price guides per region in Tunisia (TND). These are estimated ranges based on general market knowledge. Will be replaced by real data collected from the HandyTN platform.",
+  "last_updated": "2025",
+  "professions": {
+    "Plumber": {
+      "base_range": [30, 80],
+      "note": "Basic intervention. Complex pipe work or full replacement costs more."
+    },
+    "Electrician": {
+      "base_range": [40, 100],
+      "note": "Simple wiring fix to full panel inspection."
+    },
+    "HVAC Technician": {
+      "base_range": [60, 150],
+      "note": "AC cleaning, recharge, or repair."
+    },
+    "Carpenter": {
+      "base_range": [50, 200],
+      "note": "Door/window repair to custom woodwork."
+    },
+    "Painter": {
+      "base_range": [40, 300],
+      "note": "Single room to full apartment, depends on surface area."
+    },
+    "Mason": {
+      "base_range": [60, 400],
+      "note": "Minor crack repair to tiling and structural work."
+    },
+    "Locksmith": {
+      "base_range": [30, 120],
+      "note": "Lock change, door opening, security upgrade."
+    },
+    "General Handyman": {
+      "base_range": [25, 80],
+      "note": "Small miscellaneous fixes."
+    }
+  },
+  "regions": [
+    {
+      "name": "Tunis Centre",
+      "areas": ["Bab Bhar", "Lafayette", "Belvédère", "Montplaisir", "Mutuelleville"],
+      "price_factor": 1.3,
+      "demand": "very high",
+      "note": "Capital center. High demand, higher artisan rates."
+    },
+    {
+      "name": "Lac 1 / Lac 2",
+      "areas": ["Lac 1", "Lac 2", "Les Berges du Lac", "Jardins de Carthage"],
+      "price_factor": 1.5,
+      "demand": "high",
+      "note": "Premium residential and business area. Highest price zone in Tunis."
+    },
+    {
+      "name": "La Marsa / Sidi Bou Said / Carthage",
+      "areas": ["La Marsa", "Sidi Bou Said", "Carthage", "Gammarth", "Marsa Corniche"],
+      "price_factor": 1.45,
+      "demand": "high",
+      "note": "High-end coastal area. Premium pricing expected."
+    },
+    {
+      "name": "Ariana / Ennasr / El Ghazela",
+      "areas": ["Ariana", "Ennasr 1", "Ennasr 2", "El Ghazela", "Borj Louzir", "Cité El Wahat"],
+      "price_factor": 1.2,
+      "demand": "high",
+      "note": "Dense residential suburb north of Tunis. Active market."
+    },
+    {
+      "name": "Menzah / Manar / Riadh El Andalous",
+      "areas": ["Menzah 1-9", "El Manar", "Riadh El Andalous", "Cité Sportive"],
+      "price_factor": 1.25,
+      "demand": "high",
+      "note": "Upper-middle class neighborhoods. Good paying clients."
+    },
+    {
+      "name": "Ben Arous / Rades / Megrine",
+      "areas": ["Ben Arous", "Rades", "Megrine", "Hammam Lif", "Bou Mhel"],
+      "price_factor": 1.1,
+      "demand": "medium",
+      "note": "Southern suburbs of Tunis. Average pricing."
+    },
+    {
+      "name": "Manouba / Oued Ellil / Tebourba",
+      "areas": ["Manouba", "Oued Ellil", "Tebourba", "Djedeida"],
+      "price_factor": 1.0,
+      "demand": "medium",
+      "note": "Western suburbs. Standard market pricing."
+    },
+    {
+      "name": "Bardo / Ettadhamen / Mnihla",
+      "areas": ["Bardo", "Ettadhamen", "Mnihla", "Douar Hicher"],
+      "price_factor": 0.95,
+      "demand": "high",
+      "note": "Dense popular neighborhoods. Competitive low pricing."
+    },
+    {
+      "name": "Nabeul / Hammamet",
+      "areas": ["Nabeul", "Hammamet", "Kelibia", "Grombalia"],
+      "price_factor": 1.1,
+      "demand": "medium",
+      "note": "Tourist and residential mix. Seasonal demand spikes."
+    },
+    {
+      "name": "Sousse",
+      "areas": ["Sousse Ville", "Sahloul", "Khezama", "Hammam Sousse", "Kantaoui"],
+      "price_factor": 1.15,
+      "demand": "high",
+      "note": "Second biggest economic hub. Active services market."
+    },
+    {
+      "name": "Sfax",
+      "areas": ["Sfax Ville", "Sakiet Ezzit", "Sakiet Eddaier", "Thyna"],
+      "price_factor": 1.1,
+      "demand": "high",
+      "note": "Major economic city. Strong artisan market."
+    },
+    {
+      "name": "Monastir / Mahdia",
+      "areas": ["Monastir", "Mahdia", "Ksar Hellal", "Moknine"],
+      "price_factor": 1.05,
+      "demand": "medium",
+      "note": "Coastal central region. Average to slightly above market."
+    },
+    {
+      "name": "Bizerte",
+      "areas": ["Bizerte", "Menzel Bourguiba", "Mateur"],
+      "price_factor": 1.0,
+      "demand": "medium",
+      "note": "Northern coastal city. Standard pricing."
+    },
+    {
+      "name": "Kairouan / Sidi Bouzid",
+      "areas": ["Kairouan", "Sidi Bouzid", "Sbeitla"],
+      "price_factor": 0.85,
+      "demand": "low",
+      "note": "Interior regions. Lower cost of living, lower artisan rates."
+    },
+    {
+      "name": "Gafsa / Tozeur / Kebili",
+      "areas": ["Gafsa", "Tozeur", "Kebili", "Metlaoui"],
+      "price_factor": 0.8,
+      "demand": "low",
+      "note": "Southern interior. Lowest price zone."
+    },
+    {
+      "name": "Gabes / Medenine / Tataouine",
+      "areas": ["Gabes", "Medenine", "Zarzis", "Tataouine", "Djerba"],
+      "price_factor": 0.9,
+      "demand": "medium",
+      "note": "Southern coast. Djerba slightly higher due to tourism."
+    },
+    {
+      "name": "Jendouba / Kef / Siliana",
+      "areas": ["Jendouba", "Le Kef", "Siliana", "Bou Salem"],
+      "price_factor": 0.8,
+      "demand": "low",
+      "note": "Northwestern interior. Rural areas, lowest pricing."
+    }
+  ],
+  "urgency_factors": {
+    "not_urgent": 1.0,
+    "urgent": 1.25,
+    "note": "Urgent requests add ~25% due to priority scheduling."
+  },
+  "travel_cost": {
+    "under_5km": 0,
+    "5_to_10km": 5,
+    "10_to_20km": 12,
+    "above_20km": 20,
+    "unit": "TND",
+    "note": "Estimated travel cost added on top of service price."
+  },
+  "complexity_factors": {
+    "simple": 1.0,
+    "moderate": 1.2,
+    "complex": 1.4,
+    "note": "Extracted from the problem description by the AI."
+  }
+}
